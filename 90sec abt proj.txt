@@ -1,0 +1,17 @@
+I developed a Retail Omnichannel Data Engineering Lakehouse project using Databricks, PySpark, Spark SQL and Delta Lake.
+
+The business objective was to process retail sales and product information and generate analytics for store performance, category revenue and product sales.
+
+I started by generating sample sales and product data in Databricks. I implemented the Bronze layer to store raw data.
+
+In the Silver layer, I used PySpark to perform data validation, remove duplicates, handle null records, quarantine invalid data and calculate transaction revenue.
+
+I then implemented incremental data processing using watermark-based filtering and Delta MERGE. I demonstrated how five existing transactions could be updated and ten new transactions inserted without reprocessing the entire dataset.
+
+For product history, I implemented SCD Type 1 and SCD Type 2. I also demonstrated Delta Lake Time Travel to retrieve previous table versions.
+
+Finally, I created Gold tables for daily sales, category performance, top products, store performance and business KPIs, and configured a Databricks dashboard.
+
+I validated the pipeline by comparing Silver and Gold revenue, and both matched at 1,094,625.00.
+
+This project helped me practise end-to-end data engineering concepts in Databricks.
